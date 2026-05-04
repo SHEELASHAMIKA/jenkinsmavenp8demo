@@ -1,0 +1,10 @@
+---
+- hosts: localhost
+  connection: local
+
+  tasks:
+    - copy:
+        src: target/jenkins-demo-1.0-SNAPSHOT.jar
+        dest: /mnt/c/deployment/jenkins-demo-1.0-SNAPSHOT.jar
+
+    - command: java -jar /mnt/c/deployment/jenkins-demo-1.0-SNAPSHOT.jar
